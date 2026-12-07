@@ -10,7 +10,8 @@ df.head()
 targets = ["Robot_ProtectiveStop", "grip_lost"]
 
 X = df.iloc[:, 2:-3]
-y = df[targets]
+y = df[targets].copy()
+y = y.astype("int64")
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
 
