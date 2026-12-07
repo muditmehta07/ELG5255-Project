@@ -1,6 +1,7 @@
 
 import pandas as pd
 from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
 
 df = pd.read_excel("dataset.xlsx")
 df = df.dropna()
@@ -12,3 +13,11 @@ X = df.iloc[:, 2:-3]
 y = df[targets]
 
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
+
+# Scaling the training rows
+
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train.to_numpy())
+X_test_scaled = scaler.transform(X_test.to_numpy())
+y_train_np = y_train.astype(float).to_numpy()
+y_test_np = y_test.astype(float).to_numpy()
