@@ -1,0 +1,6 @@
+{
+  "selected_threshold": 3.7512173652648926,
+  "scoring_method": "max",
+  "latent_dim": 8,
+  "kl_weight": 0.05
+}
