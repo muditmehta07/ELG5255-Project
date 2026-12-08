@@ -1,5 +1,5 @@
 
-ELG5255 Project
+UR3 Fault Detection
 ===============
 
 Setup
