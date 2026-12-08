@@ -1,5 +1,5 @@
 {
-  "selected_threshold": 0.105,
+  "selected_threshold": 0.1,
   "features": [
     "Current_J0",
     "Temperature_T0",

@@ -1,5 +1,5 @@
 {
-  "selected_threshold": 0.6196915507316589,
+  "selected_threshold": 0.6196912527084351,
   "hidden_size": 32,
   "sequence_length": 5,
   "forecast_horizon": 2

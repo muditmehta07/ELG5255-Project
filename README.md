@@ -2,6 +2,7 @@
 ELG5255 Project
 ===============
 
-BASIC SETUP
+Setup
 -----------
-Activate conda environment and run 'pip install -r requirements.txt'
+
+Run `uv add -r requirements.txt`

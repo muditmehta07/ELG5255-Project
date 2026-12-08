@@ -12,4 +12,5 @@ dependencies = [
     "scikit-learn",
     "jupyter",
     "torch",
+    "xgboost>=3.4.1",
 ]
